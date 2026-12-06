@@ -1,0 +1,865 @@
+﻿**********************
+Inizio trascrizione Windows PowerShell
+Ora di inizio: 20261122162155
+Nome utente: lab\admin
+Esegui come utente: lab\admin
+Nome configurazione: 
+Computer LAB (Microsoft Windows NT 10.0.26300.0)
+Applicazione host: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ID processo: 4400
+PSVersion: 5.1.26100.9444
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9444
+BuildVersion: 10.0.26100.9444
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Trascrizione avviata. File di output: C:\Users\admin\Desktop\lab-4625-transcript.txt
+PS C:\WINDOWS\system32> ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
+True
+PS C:\WINDOWS\system32> Get-Service SplunkForwarder
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  SplunkForwarder    SplunkForwarder
+
+
+PS C:\WINDOWS\system32> Get-WinUserLanguageList
+
+
+LanguageTag     : it-IT
+Autonym         : Italiano (Italia)
+EnglishName     : Italian
+LocalizedName   : Italiano (Italia)
+ScriptName      : Latino
+InputMethodTips : {0410:00000410}
+Spellchecking   : True
+Handwriting     : False
+
+
+
+PS C:\WINDOWS\system32> $LangList = New-WinUserLanguageList en-US
+PS C:\WINDOWS\system32> Set-WinUserLanguageList $LangList -Force
+AVVISO: If the Windows Display Language has changed, it will take effect after the next sign-in.
+PS C:\WINDOWS\system32> 1..20 | ForEach-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagliata 2>$null | Out-Null; Start-Sleep -Seconds 1 }
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+net : Errore di sistema 1326.
+In riga:1 car:26
++ ... ch-Object { net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagli ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Errore di sistema 1326.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Nome utente o password non corretta.
+
+PS C:\WINDOWS\system32> (Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4625; StartTime=(Get-Date).AddMinutes(-30)} -ErrorAction SilentlyContinue | Measure-Object).Count
+3
+PS C:\WINDOWS\system32> Get-Service SplunkForwarder
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  SplunkForwarder    SplunkForwarder
+
+
+PS C:\WINDOWS\system32> net use \\127.0.0.1\IPC$ /user:utentefinto PasswordSbagliata
+Errore di sistema 1326.
+
+Nome utente o password non corretta.
+PS C:\WINDOWS\system32> (Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4625; StartTime=(Get-Date).AddMinutes(-60)} -ErrorAction SilentlyContinue | Select-Object TimeCreated, @{n='Account';e={$_.Properties[5].Value}}, @{n='LogonType';e={$_.Properties[10].Value}}).Count
+4
+PS C:\WINDOWS\system32> Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4625; StartTime=(Get-Date).AddMinutes(-60)} -ErrorAction SilentlyContinue | Select-Object TimeCreated, @{n='Account';e={$_.Properties[5].Value}}, @{n='LogonType';e={$_.Properties[10].Value}}
+
+TimeCreated         Account     LogonType
+-----------         -------     ---------
+22/11/2026 16:53:57 utentefinto         3
+22/11/2026 16:47:35 utentefinto         3
+22/11/2026 16:47:01 utentefinto         3
+22/11/2026 16:46:28 utentefinto         3
+
+
+PS C:\WINDOWS\system32> Add-Type -AssemblyName System.DirectoryServices.AccountManagement
+PS C:\WINDOWS\system32> $ctx = New-Object System.DirectoryServices.AccountManagement.PrincipalContext('Machine')
+PS C:\WINDOWS\system32> 1..20 | ForEach-Object { $ctx.ValidateCredentials('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Seconds 1v }
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+>> Errore fatale (): "Pipeline arrestata."
+>> Errore fatale (): "Pipeline arrestata."
+PS C:\WINDOWS\system32> 1..20 | ForEach-Object { $ctx.ValidateCredentials('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Seconds 1 }
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+StartSleep : Termine 'StartSleep' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:99
++ ... ls('utentefinto', 'PasswordSbagliata') | Out-Null; StartSleep -Second ...
++                                                        ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (StartSleep:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32> 1..20 | ForEach-Object { $ctx.ValidateCredentials('utentefinto', 'PasswordSbagliata') | Out-Null; Start-Sleep -Seconds 1 }
+PS C:\WINDOWS\system32> (Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4625; StartTime=(Get-Date).AddMinutes(-5)} -ErrorAction SilentlyContinue | Measure-Object).Count
+2
+PS C:\WINDOWS\system32> Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4625; StartTime=(Get-Date).AddMinutes(-10)} -ErrorAction SilentlyContinue | Select-Object TimeCreated
+
+TimeCreated
+-----------
+22/11/2026 17:06:37
+22/11/2026 17:05:13
+
+
+PS C:\WINDOWS\system32> $cred = New-Object System.Management.Automation.PSCredential('utentefinto', (ConvertTo-SecureString 'PasswordSbagliata' -AsPlainText -Force))
+PS C:\WINDOWS\system32> 1..20 | ForEach-Object { try { Start-Process cmd.exe -Credential $cred -ErrorAction Stop } catch {}; Start-Sleep -Seconds 1 }
+>> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4625; StartTime=(Get-Date).AddMinutes(-10)} -ErrorAction SilentlyContinue | Select-Object TimeCreated
+
+TimeCreated
+-----------
+22/11/2026 17:16:28
+22/11/2026 17:16:27
+22/11/2026 17:16:26
+22/11/2026 17:16:25
+22/11/2026 17:16:24
+22/11/2026 17:16:23
+22/11/2026 17:16:22
+22/11/2026 17:16:21
+22/11/2026 17:16:19
+22/11/2026 17:16:18
+22/11/2026 17:16:17
+22/11/2026 17:16:16
+22/11/2026 17:16:15
+22/11/2026 17:16:14
+22/11/2026 17:16:13
+22/11/2026 17:16:12
+22/11/2026 17:16:11
+22/11/2026 17:16:10
+22/11/2026 17:16:09
+22/11/2026 17:16:08
+
+
+PS C:\WINDOWS\system32> Stop-Transcript
+**********************
+Fine trascrizione Windows PowerShell
+Ora di fine: 20261122172643
+**********************
