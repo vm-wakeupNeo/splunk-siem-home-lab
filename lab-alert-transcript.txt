@@ -1,0 +1,91 @@
+﻿**********************
+Inizio trascrizione Windows PowerShell
+Ora di inizio: 20261205170132
+Nome utente: lab\admin
+Esegui come utente: lab\admin
+Nome configurazione: 
+Computer LAB (Microsoft Windows NT 10.0.26300.0)
+Applicazione host: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ID processo: 3852
+PSVersion: 5.1.26100.9444
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9444
+BuildVersion: 10.0.26100.9444
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Trascrizione avviata. File di output: C:\Users\admin\Desktop\lab-alert-transcript.txt
+PS C:\WINDOWS\system32> Get-Service SplunkForwarder
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  SplunkForwarder    SplunkForwarder
+
+
+PS C:\WINDOWS\system32> $cred = New-Object System.Management.Automation.PSCredential('utentefinto', (ConvertTo-SecureString 'PasswordSbagliata' -AsPlainText -Text))
+PS C:\WINDOWS\system32> Errore fatale (ConvertTo-SecureString): "Impossibile trovare un parametro corrispondente al nome 'Text'."
+ConvertTo-SecureString : Impossibile trovare un parametro corrispondente al nome 'Text'.
+In riga:1 car:134
++ ... to', (ConvertTo-SecureString 'PasswordSbagliata' -AsPlainText -Text))
++                                                                   ~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [ConvertTo-SecureString], ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.ConvertToSecureStringCommand
+ConvertTo-SecureString : Impossibile trovare un parametro corrispondente al nome 'Text'.
+In riga:1 car:134
++ ... to', (ConvertTo-SecureString 'PasswordSbagliata' -AsPlainText -Text))
++                                                                   ~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [ConvertTo-SecureString], ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.ConvertToSecureStringComma
+   nd
+
+PS C:\WINDOWS\system32> $cred = New-Object System.Management.Automation.PSCredential('utentefinto', (ConvertTo-SecureString 'PasswordSbagliata' -AsPlainText -Force))
+PS C:\WINDOWS\system32> 1..20 | ForEach-Object { try { Start-Process cmd.exe -Credential $cred -ErrorAction Stop } catch {}; Start-Sleep -Seconds 1 }
+>> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> $cred = New-Object System.Management.Automation.PSCredential('utentefinto', (ConvertTo-SecureString 'PasswordSbagliata' -AsPlainText -Force))
+PS C:\WINDOWS\system32> 1..20 | ForEach-Object { try { Start-Process cmd.exe -Credential $cred -ErrorAction Stop } catch {}; Start-Sleep -Seconds 1 }
+>> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+PS C:\WINDOWS\system32> Stop-Transcript
+**********************
+Fine trascrizione Windows PowerShell
+Ora di fine: 20261205174529
+**********************
