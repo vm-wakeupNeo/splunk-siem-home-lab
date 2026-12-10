@@ -1,0 +1,93 @@
+﻿**********************
+Inizio trascrizione Windows PowerShell
+Ora di inizio: 20261207211412
+Nome utente: lab\admin
+Esegui come utente: lab\admin
+Nome configurazione: 
+Computer LAB (Microsoft Windows NT 10.0.26300.0)
+Applicazione host: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ID processo: 6808
+PSVersion: 5.1.26100.9444
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9444
+BuildVersion: 10.0.26100.9444
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Trascrizione avviata. File di output: C:\Users\admin\Desktop\lab-base64-transcript.txt
+PS C:\WINDOWS\system32> $enc = [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes('whoami'))
+PS C:\WINDOWS\system32> powershell.exe -EncodedCommand $enc
+lab\admin
+PS C:\WINDOWS\system32> Get-WinEvent -LogName "Microsoft-Windows-Sysmon/Operational" -MaxEvents 200 | Where-Object {$_.Message -like "*EncodedCommand*"} | Select-Object TimeCreated, Id
+
+TimeCreated         Id
+-----------         --
+07/12/2026 21:19:19  1
+07/12/2026 21:19:16  1
+
+
+PS C:\WINDOWS\system32> GetService SplunkForwarder
+GetService : Termine 'GetService' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. 
+Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:1 car:1
++ GetService SplunkForwarder
++ ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (GetService:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+GetService : Termine 'GetService' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o
+file script. Controllare l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi
+riprovare.
+In riga:1 car:1
++ GetService SplunkForwarder
++ ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (GetService:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32> Get-Service SplunkForwarder
+
+Status   Name               DisplayName
+------   ----               -----------
+Start... SplunkForwarder    SplunkForwarder
+
+
+PS C:\WINDOWS\system32> Restart-Service SplunkForwarder
+Restart-Service : Impossibile arrestare il servizio 'SplunkForwarder (SplunkForwarder)' a causa del seguente errore: 
+Impossibile arrestare il servizio SplunkForwarder sul computer '.'.
+In riga:1 car:1
++ Restart-Service SplunkForwarder
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : CloseError: (System.ServiceProcess.ServiceController:ServiceController) 
+[Restart-Service], ServiceCommandException
+    + FullyQualifiedErrorId : CouldNotStopService,Microsoft.PowerShell.Commands.RestartServiceCommand
+Restart-Service : Impossibile arrestare il servizio 'SplunkForwarder (SplunkForwarder)' a causa del
+seguente errore: Impossibile arrestare il servizio SplunkForwarder sul computer '.'.
+In riga:1 car:1
++ Restart-Service SplunkForwarder
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : CloseError: (System.ServiceProcess.ServiceController:ServiceController) [Rest
+   art-Service], ServiceCommandException
+    + FullyQualifiedErrorId : CouldNotStopService,Microsoft.PowerShell.Commands.RestartServiceCommand
+
+PS C:\WINDOWS\system32> Start-Service SplunkForwarder
+AVVISO: Attendere. Avvio del servizio 'SplunkForwarder (SplunkForwarder)' in corso...
+AVVISO: Attendere. Avvio del servizio 'SplunkForwarder (SplunkForwarder)' in corso...
+AVVISO: Attendere. Avvio del servizio 'SplunkForwarder (SplunkForwarder)' in corso...
+AVVISO: Attendere. Avvio del servizio 'SplunkForwarder (SplunkForwarder)' in corso...
+AVVISO: Attendere. Avvio del servizio 'SplunkForwarder (SplunkForwarder)' in corso...
+AVVISO: Attendere. Avvio del servizio 'SplunkForwarder (SplunkForwarder)' in corso...
+PS C:\WINDOWS\system32> Get-Service SplunkForwarder
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  SplunkForwarder    SplunkForwarder
+
+
+PS C:\WINDOWS\system32> [Text.Encoding]::Unicode.GetString([Convert]::FromBase64String('dwBoAG8AYQBtAGkA'))
+whoami
+PS C:\WINDOWS\system32> Stop-Transcript
+**********************
+Fine trascrizione Windows PowerShell
+Ora di fine: 20261207214247
+**********************
