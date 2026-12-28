@@ -1,0 +1,204 @@
+**********************
+Inizio trascrizione Windows PowerShell
+Ora di inizio: 20261227175342
+Nome utente: lab\admin
+Esegui come utente: lab\admin
+Nome configurazione: 
+Computer LAB (Microsoft Windows NT 10.0.26300.0)
+Applicazione host: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ID processo: 8068
+PSVersion: 5.1.26100.9444
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9444
+BuildVersion: 10.0.26100.9444
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Trascrizione avviata. File di output: C:\Users\admin\Desktop\lab04.txt
+PS C:\WINDOWS\system32> net accounts
+Min. tra tempo limite e disconnessione imposta:              Mai
+Durata minima della password (giorni):                       0
+Durata massima della password (giorni):                      42
+Lunghezza minima della password:                             0
+Lunghezza cronologia della password:                         Nessuno
+Soglia di blocchi:                                           10
+Durata dei blocchi (minuti):                                 10
+Finestra di osservazione dei blocchi (minuti):               10
+Ruolo del computer:                                          WORKSTATION
+Esecuzione comando riuscita.
+PS C:\WINDOWS\system32> net accounts /lockoutthreshold:20
+Esecuzione comando riuscita.
+PS C:\WINDOWS\system32> net accounts
+Min. tra tempo limite e disconnessione imposta:              Mai
+Durata minima della password (giorni):                       0
+Durata massima della password (giorni):                      42
+Lunghezza minima della password:                             0
+Lunghezza cronologia della password:                         Nessuno
+Soglia di blocchi:                                           20
+Durata dei blocchi (minuti):                                 10
+Finestra di osservazione dei blocchi (minuti):               10
+Ruolo del computer:                                          WORKSTATION
+Esecuzione comando riuscita.
+PS C:\WINDOWS\system32> #soglia alzata per il lab, poi la ripristino
+PS C:\WINDOWS\system32> $LabPassword = Read-Host "Password inventata per soclab_user" -AsSecureString
+PS C:\WINDOWS\system32> New-LocalUser -Name "soclab_user" -Password $LabPassword -Description "Account temporaneo Lab 04 Splunk"
+
+Name        Enabled Description
+----        ------- -----------
+soclab_user True    Account temporaneo Lab 04 Splunk
+
+
+PS C:\WINDOWS\system32> Get-LocalUser -Name "soclab_user"
+
+Name        Enabled Description
+----        ------- -----------
+soclab_user True    Account temporaneo Lab 04 Splunk
+
+
+PS C:\WINDOWS\system32> Get-Date
+
+domenica 27 dicembre 2026 18:14:33
+
+
+PS C:\WINDOWS\system32> $WrongPassword = ConvertTo-SecureString "PasswordSbagliata-Lab04" -AsPlainText -Force
+PS C:\WINDOWS\system32> $WrongCredential = New-Object System.Management.Automation.PSCredential("soclab_user", $WrongPassword)
+PS C:\WINDOWS\system32> 1..3 | ForEach-Object {try{Start-Process powershell.exe -Credential $WrongCredential -WorkingDirectory "C:\Windows\System32" -ArgumentList "-NoProfile -Command whoami" -ErrorAction Stop} catch {Write-Host "Tentativo $_ fallito: $($_.Exception.Message)"} Start-Sleep -Seconds 1}
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta. fallito: Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta.
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta. fallito: Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta.
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta. fallito: Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta.
+PS C:\WINDOWS\system32> $CorrectPassword = Read-Host "Password corretta soclab_user" -AsSecureString
+PS C:\WINDOWS\system32> $CorrectCredential = New-Object System.Management.Automation.PSCredential("soclab_user", $CorrectPassword)
+PS C:\WINDOWS\system32> Start-Process powershell.exe -Credential $CorrectCredential -WorkingDirectory "C:\Windows\System32" -ArgumentList "-NoProfile -Command whoami" -Wait
+PS C:\WINDOWS\system32> Get-Date
+
+domenica 27 dicembre 2026 18:32:13
+
+
+PS C:\WINDOWS\system32> Get-Date
+
+domenica 27 dicembre 2026 18:36:16
+
+
+PS C:\WINDOWS\system32> 1..3 | ForEach-Object {$n = $_ try{Start-Process powershell.exe -Credential $WrongCredential -WorkingDirectory "C:\Windows\System32" -ArgumentList "-NoProfile -Command whoami" -ErrorAction Stop} catch {Write-Host "Tentativo $n fallito"} Start-Sleep -Seconds 1}
+In riga:1 car:32
++ 1..3 | ForEach-Object {$n = $_ try{Start-Process powershell.exe -Cred ...
++                                ~~~
+Token 'try' imprevisto nell'espressione o nell'istruzione.
+In riga:1 car:32
++ 1..3 | ForEach-Object {$n = $_ try{Start-Process powershell.exe -Cred ...
++                                ~~~
+Token 'try' imprevisto nell'espressione o nell'istruzione.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+
+PS C:\WINDOWS\system32> 1..3 | ForEach-Object {$n = $_; try {Start-Process powershell.exe -Credential $WrongCredential -WorkingDirectory "C:\Windows\System32" -ArgumentList "-NoProfile -Command whoami" -ErrorAction Stop} catch {Write-Host "Tentativo $n fallito"} Start-Sleep -Seconds 1}
+>> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 1 fallito
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 2 fallito
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 3 fallito
+PS C:\WINDOWS\system32> Start-Process powershell.exe -Credential $CorrectCredential -WorkingDirectory "C:\Windows\System32" -ArgumentList "-NoProfile -Command whoami" -Wait
+PS C:\WINDOWS\system32> Get-Date
+
+domenica 27 dicembre 2026 18:41:31
+
+
+PS C:\WINDOWS\system32> Get-WinEvent -FilterHashTable @{LogName='Security'; Id=4625,4624; StartTime=(Get-Date).AddMinutes(-60)} | Where-Object { $.Message -match 'soclab_user' } | Sort-Object TimeCreated | Select-Object TimeCreated, Id
+[... output di errore ripetuto omesso: nel comando mancava il carattere _ in $_.Message ...]
+PS C:\WINDOWS\system32> Get-WinEvent -FilterHashTable @{LogName='Security'; Id=4625,4624; StartTime=(Get-Date).AddMinutes(-60)} | Where-Object { $_.Message -match 'soclab_user' } | Sort-Object TimeCreated | Select-Object TimeCreated, Id
+
+TimeCreated           Id
+-----------           --
+27/12/2026 18:24:56 4625
+27/12/2026 18:24:57 4625
+27/12/2026 18:24:58 4625
+27/12/2026 18:31:55 4624
+27/12/2026 18:40:46 4625
+27/12/2026 18:40:47 4625
+27/12/2026 18:40:49 4625
+27/12/2026 18:41:24 4624
+
+
+PS C:\WINDOWS\system32> Get-Date; 1..12 | ForEach-Object { $n = $_; try { Start-Process powershell.exe -Credential $WrongCredential -WorkingDirectory "C:\Windows\System32" -ArgumentList "-NoProfile -Command whoami" -ErrorAction Stop } catch { Write-Host "Tentativo $n fallito" }; Start-Sleep -Seconds 1 }; Start-Process powershell.exe -Credential $CorrectCredential -WorkingDirectory "C:\Windows\System32" -ArgumentList "-NoProfile -Command whoami" -Wait; Get-Date
+
+domenica 27 dicembre 2026 18:54:15
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 1 fallito
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 2 fallito
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 3 fallito
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 4 fallito
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 5 fallito
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 6 fallito
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 7 fallito
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 8 fallito
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 9 fallito
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 10 fallito
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 11 fallito
+PS C:\WINDOWS\system32> Errore fatale (Start-Process): "Impossibile eseguire il comando a causa dell'errore seguente: Nome utente o password non corretta."
+Tentativo 12 fallito
+domenica 27 dicembre 2026 18:54:31
+
+
+PS C:\WINDOWS\system32> Get-WinEvent -FilterHashTable @{LogName='Security'; Id=4625,4624; StartTime='2026-12-27 18:54:00'; EndTime='2026-12-27 18:56:00'} | Where-Object { $.Message -match 'soclab_user' } | Group-Object Id | Select-Object Name, Count
+[... output di errore ripetuto omesso: nel comando mancava il carattere _ in $_.Message ...]
+PS C:\WINDOWS\system32> Get-WinEvent -FilterHashTable @{LogName='Security'; Id=4625,4624; StartTime='2026-12-27 18:54:00'; EndTime='2026-12-27 18:56:00'} | Where-Object { $_.Message -match 'soclab_user' } | Group-Object Id | Select-Object Name, Count
+
+Name Count
+---- -----
+4624     1
+4625    12
+
+
+PS C:\WINDOWS\system32> net accounts /lockoutthreshold:10
+Esecuzione comando riuscita.
+PS C:\WINDOWS\system32> net accounts
+Min. tra tempo limite e disconnessione imposta:              Mai
+Durata minima della password (giorni):                       0
+Durata massima della password (giorni):                      42
+Lunghezza minima della password:                             0
+Lunghezza cronologia della password:                         Nessuno
+Soglia di blocchi:                                           10
+Durata dei blocchi (minuti):                                 10
+Finestra di osservazione dei blocchi (minuti):               10
+Ruolo del computer:                                          WORKSTATION
+Esecuzione comando riuscita.
+PS C:\WINDOWS\system32> Remove-LocalUser -Name "soclab_user"
+PS C:\WINDOWS\system32> Get-LocalUser -Name "soclab_user" -ErrorAction
+>> Errore fatale (Get-LocalUser): "Argomento mancante per il parametro 'ErrorAction'. Specificare un parametro di tipo 'System.Management.Automation.ActionPreference' e riprovare."
+Get-LocalUser : Argomento mancante per il parametro 'ErrorAction'. Specificare un parametro di tipo 
+'System.Management.Automation.ActionPreference' e riprovare.
+In riga:1 car:35
++ Get-LocalUser -Name "soclab_user" -ErrorAction
++                                   ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Get-LocalUser], ParameterBindingException
+    + FullyQualifiedErrorId : MissingArgument,Microsoft.PowerShell.Commands.GetLocalUserCommand
+Get-LocalUser : Argomento mancante per il parametro 'ErrorAction'. Specificare un parametro di tipo
+'System.Management.Automation.ActionPreference' e riprovare.
+In riga:1 car:35
++ Get-LocalUser -Name "soclab_user" -ErrorAction
++                                   ~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Get-LocalUser], ParameterBindingException
+    + FullyQualifiedErrorId : MissingArgument,Microsoft.PowerShell.Commands.GetLocalUserCommand
+
+PS C:\WINDOWS\system32> Get-LocalUser -Name "soclab_user" -ErrorAction SilentlyContinue
+PS C:\WINDOWS\system32> Stop-Transcript
+**********************
+Fine trascrizione Windows PowerShell
+Ora di fine: 20261227195846
+**********************

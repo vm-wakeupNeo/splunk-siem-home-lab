@@ -1,0 +1,133 @@
+"_time",EventCode,"_raw"
+"2026-12-27T17:54:27.843+0000",4624,"12/27/2026 06:54:27.843 PM
+LogName=Security
+EventCode=4624
+EventType=0
+ComputerName=lab
+SourceName=Microsoft Windows security auditing.
+Type=Informazioni
+RecordNumber=21194
+Keywords=Controllo riuscito
+TaskCategory=Process Creation
+OpCode=Informazioni
+Message=Accesso di un account riuscito.
+
+Soggetto:
+	ID sicurezza:		S-1-5-21-XXXX-XXXX-XXXX-1001
+	Nome account:		admin
+	Dominio account:		lab
+	ID accesso:		0x50DFB
+
+Informazioni di accesso:
+	Tipo di accesso:		2
+	Modalità amministrativa limitata::	-
+	Credential Guard remoto:	-
+	Account virtuale:		No
+	Token elevato:		No
+
+Livello rappresentazione:		Rappresentazione
+
+Nuovo accesso:
+	ID sicurezza:		S-1-5-21-XXXX-XXXX-XXXX-1002
+	Nome account:		soclab_user
+	Dominio account:		lab
+	ID accesso:		0xA0614F
+	ID accesso collegato:		0x0
+	Nome account di rete:	-
+	Dominio account di rete:	-
+	GUID accesso:		{00000000-0000-0000-0000-000000000000}
+
+Informazioni sul processo:
+	ID processo:		0x1c04
+	Nome processo:		C:\Windows\System32\svchost.exe
+
+Informazioni di rete:
+	Nome Workstation:	LAB
+	Indirizzo rete di origine:	::1
+	Porta di origine:		0
+
+Informazioni di autenticazione dettagliate:
+	Processo di accesso:		seclogo
+	Pacchetto di autenticazione:	Negotiate
+	Servizi transitati:	-
+	Nome pacchetto (solo NTLM):	-
+	Lunghezza chiave:		0
+
+Questo evento viene generato quando viene creata una sessione di accesso. Viene generato nel computer in cui è stato effettuato l'accesso.
+
+Il campo Soggetto indica l'account nel sistema locale che ha richiesto l'accesso. Generalmente si tratta di un servizio, quale il servizio Server, o di un processo locale, ad esempio Winlogon.exe o Services.exe.
+
+Il campo Tipo di accesso indica il tipo di accesso che È stato effettuato. I tipi più comuni sono 2 (interattivo) e 3 (rete).
+
+Il campo Nuovo accesso indica l’account per il quale è stato creato il nuovo accesso, vale a dire l’account che ha effettuato l’accesso.
+
+TI campi Informazioni di rete indicano l'origine della richiesta di accesso remota. Il nome della workstation non è sempre disponibile e può essere vuoto in alcuni casi.
+
+Il campo del livello di rappresentazione indica la portata della rappresentazione consentita a un processo nella sessione di accesso.
+
+Il campo Informazioni di autenticazione fornisce informazioni dettagliate sulla specifica richiesta di accesso.
+	- GUID accesso è un identificatore univoco che può essere utilizzato per correlare questo evento a un evento KDC.
+	- Servizi transitati indica quali servizi intermedi hanno partecipato alla richiesta di accesso.
+	- Nome pacchetto indica quale sottoprotocollo dei protocolli NTLM è stato utilizzato.
+	- Lunghezza chiave indica la lunghezza della chiave di sessione generata. Se non è stata richiesta alcuna chiave di sessione, la lunghezza sarà 0."
+"2026-12-27T17:54:26.778+0000",4625,"12/27/2026 06:54:26.778 PM
+LogName=Security
+EventCode=4625
+EventType=0
+ComputerName=lab
+SourceName=Microsoft Windows security auditing.
+Type=Informazioni
+RecordNumber=21191
+Keywords=Controllo non riuscito
+TaskCategory=Process Creation
+OpCode=Informazioni
+Message=Accesso di un account non riuscito.
+
+Soggetto:
+	ID sicurezza:		S-1-5-21-XXXX-XXXX-XXXX-1001
+	Nome account:		admin
+	Dominio account:		lab
+	ID accesso:		0x50DFB
+
+Tipo di accesso:			2
+
+Account il cui accesso non è riuscito:
+	ID sicurezza:		S-1-0-0
+	Nome account:		soclab_user
+	Dominio account:		lab
+
+Informazioni sull'errore:
+	Motivo dell'errore:		Nome utente sconosciuto o password errata.
+	Stato:			0xC000006D
+	Stato secondario:		0xC000006A
+
+Informazioni sul processo:
+	ID processo chiamante:	0x1c04
+	Nome processo chiamante:	C:\Windows\System32\svchost.exe
+
+Informazioni di rete:
+	Nome workstation:	LAB
+	Indirizzo di rete di origine:	::1
+	Porta di origine:		0
+
+Informazioni di autenticazione dettagliate:
+	Processo di accesso:		seclogo
+	Pacchetto di autenticazione:	Negotiate
+	Servizi transitati:	-
+	Nome pacchetto (solo NTLM):	-
+	Lunghezza chiave:		0
+
+Questo evento viene generato quando una richiesta di accesso non ha esito positivo. Viene generato nel computer in cui è stato tentato l'accesso.
+
+Il campo Soggetto indica l'account nel sistema locale che ha richiesto l'accesso. Generalmente si tratta di un servizio, quale il servizio Server, o di un processo locale, ad esempio Winlogon.exe o Services.exe.
+
+Il campo Tipo di accesso indica il tipo di accesso richiesto. I tipi più comuni sono 2 (interattivo) e 3 (rete).
+
+Il campo Informazioni sul processo indica l'account e il processo nel sistema che hanno richiesto l'accesso.
+
+Il campo Informazioni di rete indica l'origine della richiesta di accesso remota. Il nome della workstation non è sempre disponibile e può essere vuoto in alcuni casi.
+
+Il campo Informazioni di autenticazione fornisce informazioni dettagliate sulla specifica richiesta di accesso.
+	- Servizi transitati indica quali servizi intermedi hanno partecipato alla richiesta di accesso.
+	- Nome pacchetto indica quale sottoprotocollo dei protocolli NTLM è stato utilizzato.
+	- Lunghezza chiave indica la lunghezza della chiave di sessione generata. Se non è stata richiesta alcuna chiave di sessione, la lunghezza sarà pari a zero."
